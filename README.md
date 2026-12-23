@@ -48,6 +48,37 @@ class Walyson:
 
 <img src="assets/divisor.svg" width="100%" alt="">
 
+## 🏅 Certificações
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+<a href="https://www.credly.com/badges/4a362630-46a1-4baa-bf9c-9a21b4d05bdf/public_url"><img src="https://images.credly.com/images/d934d95e-a8a8-4e9c-932e-e52f95eb248e/image.png" width="110" alt="Associado - Engenharia de Dados"></a><br>
+<b>Associado - Engenharia de Dados</b><br>
+<sub>Itaú Unibanco · dez. 2026</sub>
+</td>
+<td align="center" width="25%">
+<a href="https://www.credly.com/badges/f15ffb57-e7ed-4ed7-9ddf-1b2eac21c821/public_url"><img src="https://images.credly.com/images/f285a942-99fa-4184-b85f-1fb3e810ff53/blob" width="110" alt="Automação No/Low Code - Fundação"></a><br>
+<b>Automação No/Low Code - Fundação</b><br>
+<sub>Itaú Unibanco · jan. 2026</sub>
+</td>
+<td align="center" width="25%">
+<a href="https://www.credly.com/badges/3dd0e331-df49-4eae-8dcc-3c4d384d6ba0/public_url"><img src="https://images.credly.com/images/0c501055-95b4-4246-b95e-5636db04002c/blob" width="110" alt="Fundamentos de Dados"></a><br>
+<b>Fundamentos de Dados</b><br>
+<sub>Itaú Unibanco · dez. 2026</sub>
+</td>
+<td align="center" width="25%">
+<a href="https://www.credly.com/badges/2ef2b7ca-4a34-4be1-8c7d-1ce8b32c11bf/public_url"><img src="https://images.credly.com/images/1d349e62-d7cd-46d3-82a4-c9f3cf017728/image.png" width="110" alt="Lean Six Sigma White Belt"></a><br>
+<b>Lean Six Sigma White Belt</b><br>
+<sub>Itaú Unibanco · jul. 2026</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://www.credly.com/users/walyson-costa/badges"><img src="https://img.shields.io/badge/Ver_todas_na_Credly-0b1f3a?style=for-the-badge&logo=credly&logoColor=00e57a" alt="Ver todas na Credly"></a></p>
+
+<img src="assets/divisor.svg" width="100%" alt="">
+
 ## 🚀 Projetos
 
 ### Em destaque
