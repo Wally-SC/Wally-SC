@@ -21,6 +21,8 @@ MONO = "'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace"
 
 PROJETOS = [
     # (nome, descrição, tecnologias, selo, destaque)
+    ("ai-usage-tracker", "Consumo de Devin, Copilot e Bedrock por dev: API Go com validação que acumula erros, DynamoDB sem Scan com 409 transacional e painel Angular.",
+     ["Go", "DynamoDB", "Angular"], "89 testes", True),
     ("servicedesk-ledger", "Painel de SLA e backlog, cobrança recorrente e laboratório de índices, com todo o cálculo analítico em SQL.",
      ["FastAPI", "PostgreSQL", "SQL"], "204 testes", True),
     ("lsm-kv-store", "Banco chave-valor LSM-tree escrito do zero: WAL, SSTables com índice esparso, filtro de Bloom e compactação.",
@@ -28,7 +30,7 @@ PROJETOS = [
     ("controle-de-estoque", "Estoque com consistência forte sob alta concorrência: lock pessimista por produto no PostgreSQL e API REST.",
      ["FastAPI", "PostgreSQL", "Docker"], "182 testes", True),
     ("consulta-cnpj", "Consulta de CNPJ em lote: envie planilha, CSV ou TXT e receba porte, ramo de atuação e situação cadastral.",
-     ["Web", "OpenCNPJ", "CNPJá"], "app web", True),
+     ["Web", "OpenCNPJ", "CNPJá"], "app web", False),
     ("pipeline-medallion-duckdb", "Pipeline de dados nas camadas bronze, silver e gold com DuckDB e SQL.",
      ["Python", "DuckDB", "SQL"], "dados", True),
     ("pedidos-clean-architecture", "Módulo de pedidos organizado em Clean Architecture.",

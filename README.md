@@ -27,6 +27,7 @@ class Walyson:
 
 <p>
 <img src="https://img.shields.io/badge/Python-0b1f3a?style=flat-square&logo=python&logoColor=00e57a">
+<img src="https://img.shields.io/badge/Go-0b1f3a?style=flat-square&logo=go&logoColor=00e57a">
 <img src="https://img.shields.io/badge/FastAPI-0b1f3a?style=flat-square&logo=fastapi&logoColor=00e57a">
 <img src="https://img.shields.io/badge/SQL-0b1f3a?style=flat-square&logo=postgresql&logoColor=00e57a">
 <img src="https://img.shields.io/badge/pytest-0b1f3a?style=flat-square&logo=pytest&logoColor=00e57a">
@@ -52,10 +53,10 @@ class Walyson:
 ### Em destaque
 
 <p align="center">
+<a href="https://github.com/Wally-SC/ai-usage-tracker"><img src="assets/card-ai-usage-tracker.svg" width="49%" alt="ai-usage-tracker"></a>
 <a href="https://github.com/Wally-SC/servicedesk-ledger"><img src="assets/card-servicedesk-ledger.svg" width="49%" alt="servicedesk-ledger"></a>
 <a href="https://github.com/Wally-SC/lsm-kv-store"><img src="assets/card-lsm-kv-store.svg" width="49%" alt="lsm-kv-store"></a>
 <a href="https://github.com/Wally-SC/controle-de-estoque"><img src="assets/card-controle-de-estoque.svg" width="49%" alt="controle-de-estoque"></a>
-<a href="https://github.com/Wally-SC/consulta-cnpj"><img src="assets/card-consulta-cnpj.svg" width="49%" alt="consulta-cnpj"></a>
 </p>
 
 ### Engenharia de software e dados
@@ -71,6 +72,7 @@ class Walyson:
 <summary><b>Mais projetos: aplicações e fundamentos</b></summary>
 <br>
 <p align="center">
+<a href="https://github.com/Wally-SC/consulta-cnpj"><img src="assets/card-consulta-cnpj.svg" width="49%" alt="consulta-cnpj"></a>
 <a href="https://github.com/Wally-SC/api-biblioteca"><img src="assets/card-api-biblioteca.svg" width="49%" alt="api-biblioteca"></a>
 <a href="https://github.com/Wally-SC/gerenciador-financeiro"><img src="assets/card-gerenciador-financeiro.svg" width="49%" alt="gerenciador-financeiro"></a>
 <a href="https://github.com/Wally-SC/calculadora-cli"><img src="assets/card-calculadora-cli.svg" width="49%" alt="calculadora-cli"></a>

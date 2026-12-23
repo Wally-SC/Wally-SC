@@ -290,7 +290,7 @@ footer b { color: var(--verde); font-weight: 500; }
         </div>
       </div>
       <div class="numeros">
-        <div class="numero revela" style="--atraso:.05s"><b data-conta="13">0</b><span>projetos públicos no GitHub</span></div>
+        <div class="numero revela" style="--atraso:.05s"><b data-conta="14">0</b><span>projetos públicos no GitHub</span></div>
         <div class="numero revela" style="--atraso:.15s"><b data-conta="328">0</b><span>testes nos dois maiores projetos</span></div>
         <div class="numero revela" style="--atraso:.25s"><b data-conta="20" data-prefixo="~" data-sufixo="%">0</b><span>de redução de custo de nuvem em pipelines</span></div>
         <div class="numero revela" style="--atraso:.35s"><b data-conta="8" data-prefixo="~" data-sufixo="h">0</b><span>por semana economizadas com automação e IA</span></div>
@@ -303,7 +303,7 @@ footer b { color: var(--verde); font-weight: 500; }
     <div class="rotulo revela">02 · stack</div>
     <h2 class="revela">Ferramentas do <em>dia a dia</em></h2>
     <div class="stack">
-      <div class="painel revela"><h3><i>&lt;/&gt;</i> Engenharia de Software</h3><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">pytest</span><span class="chip">SQL</span><span class="chip">Java</span><span class="chip">C# / .NET</span><span class="chip">Angular</span><span class="chip">Docker</span></div></div>
+      <div class="painel revela"><h3><i>&lt;/&gt;</i> Engenharia de Software</h3><div class="chips"><span class="chip">Python</span><span class="chip">Go</span><span class="chip">FastAPI</span><span class="chip">pytest</span><span class="chip">SQL</span><span class="chip">Java</span><span class="chip">C# / .NET</span><span class="chip">Angular</span><span class="chip">Docker</span></div></div>
       <div class="painel revela" style="--atraso:.1s"><h3><i>☁</i> Cloud e Dados</h3><div class="chips"><span class="chip">AWS Glue</span><span class="chip">Athena</span><span class="chip">S3</span><span class="chip">EC2</span><span class="chip">Serverless</span><span class="chip">Kafka</span><span class="chip">DuckDB</span><span class="chip">PostgreSQL</span></div></div>
       <div class="painel revela" style="--atraso:.2s"><h3><i>⚙</i> Automação e Integração</h3><div class="chips"><span class="chip">Microsoft Graph</span><span class="chip">Power Apps</span><span class="chip">Power Automate</span><span class="chip">SharePoint</span><span class="chip">VBA</span></div></div>
       <div class="painel revela" style="--atraso:.3s"><h3><i>◆</i> BI e IA</h3><div class="chips"><span class="chip">Power BI</span><span class="chip">QuickSight</span><span class="chip">Amazon Bedrock</span><span class="chip">Claude</span><span class="chip">Copilot</span><span class="chip">Git</span></div></div>
@@ -344,6 +344,9 @@ footer b { color: var(--verde); font-weight: 500; }
 <script>
 (() => {
   const PROJETOS = [
+    { nome: "ai-usage-tracker", cat: "eng", destaque: true, selo: "89 testes", icone: "ia",
+      desc: "Case técnico: API em Go que valida (acumulando todos os erros) e registra o consumo de Devin, Copilot e Bedrock. DynamoDB single-table sem Scan, idempotência transacional com 409, custos em micro-USD e painel Angular com resumo mensal. Sobe inteiro com docker compose up.",
+      tec: ["Go", "DynamoDB", "LocalStack", "Angular", "Docker"] },
     { nome: "servicedesk-ledger", cat: "dados", destaque: true, selo: "204 testes", icone: "grafico",
       desc: "Painel de SLA e backlog (p50/p90/p95 em horas úteis), cobrança recorrente com franquia e excedente, e laboratório de índices com planos de execução lado a lado. Todo o cálculo analítico em SQL.",
       tec: ["FastAPI", "PostgreSQL", "SQL", "Docker"] },
@@ -389,6 +392,7 @@ footer b { color: var(--verde); font-weight: 500; }
     ["eng", "Engenharia de software"], ["apps", "Aplicações"], ["base", "Fundamentos"],
   ];
   const ICONES = {
+    ia: '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/>',
     db: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
     caixa: '<path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/>',
     busca: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
